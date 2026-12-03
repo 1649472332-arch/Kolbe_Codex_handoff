@@ -1,0 +1,15 @@
+item,qty,nominal geometry (mm),model length (mm),selection status
+endplate,2,150 square x 18; two blind pin seats,,material/interface TBD
+insulator,2,150 square x 7,,material/interface TBD
+cathode,4,"100 square x 0.35, tab -X",,material/interface TBD
+frame,6,"150 square x 4, 75 window, paired grooves and Y bores",,material/interface TBD
+seal,12,"85 square R7, free CS 1, compressed to 0.75",,material/interface TBD
+anode,3,"100 square x 0.35, tab +X",,material/interface TBD
+rod,8,"M8 nominal, smooth envelope",96.65,material/interface TBD
+washer,16,OD16 x ID9 x 1.6,,material/interface TBD
+nut,16,"M8 nominal, AF13 x 6.5, smooth envelope",,material/interface TBD
+pin,2,OD3,44.05,material/interface TBD
+branch,12,ID1.5 x OD3.5 x L18,,material/interface TBD
+header,2,"12 square, ID4 main gallery",29.75,material/interface TBD
+main_tube,2,ID4 x OD8 x L15 envelope,15.0,material/interface TBD
+"external pump, reservoir, separator, leads, fittings, insulation sleeves and header supports",TBD,system interfaces,,"TBD, omitted from CAD package"

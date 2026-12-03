@@ -1,0 +1,18 @@
+{
+  "status": "Engineering review only",
+  "baseline_commit": "c7b34eccacfe5c2adfbe30a02c9bd7a642cfc2c6",
+  "electrode_counts": [3, 5, 7],
+  "electrode": 100, "electrode_r": 2, "foil": 0.35,
+  "ear_width": 14, "ear_tip": 98, "ear_hole": 5.5, "ear_hole_setback": 7,
+  "frame": 150, "frame_r": 5, "gap": 4,
+  "window": 75, "window_r": 4,
+  "seal_center": 85, "seal_r": 7, "seal_cs": 1, "groove_w": 1.4, "groove_d": 0.75,
+  "endplate": 18, "insulator": 7, "notch_w": 20, "notch_depth": 5,
+  "rod": 8, "rod_clearance": 9, "rod_x": 65, "rod_y": [19, 57],
+  "washer_od": 16, "washer_t": 1.6, "nut_af": 13, "nut_t": 6.5, "rod_projection": 2,
+  "pin": 3, "pin_clearance": 3.2, "pin_points": [[48, 63], [-48, 63]], "pin_seat": 2, "pin_engagement": 1.8,
+  "branch_id": 1.5, "branch_od": 3.5, "branch_length": 18,
+  "header_id": 4, "header_w": 12, "header_end_margin": 4, "header_blind_web": 2,
+  "main_tube_od": 8, "main_tube_length": 15,
+  "explode_spacing": 8
+}

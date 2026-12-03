@@ -1,0 +1,69 @@
+{
+  "status": "Engineering review only",
+  "freecad": [
+    "1",
+    "1",
+    "1"
+  ],
+  "nominal_clearances_mm": {
+    "window_to_inner_groove_xy_mm": 4.299999999999997,
+    "foil_past_outer_groove_xy_mm": 6.8,
+    "bore_to_groove_floor_mm": 0.5,
+    "groove_to_groove_web_mm": 2.5,
+    "branch_to_branch_od_clearance_mm": 0.8499999999999996,
+    "rod_hole_to_frame_edge_mm": 5.5,
+    "rod_hole_to_electrode_body_mm": 10.5,
+    "washer_to_ear_y_mm": 4.0,
+    "branch_to_frame_face_mm": 0.25,
+    "pin_to_blind_bottom_mm": 0.19999999999999996
+  },
+  "negative_inputs": {
+    "electrode_counts": "rejected",
+    "branch_id": "rejected",
+    "groove_w": "rejected",
+    "rod_x": "rejected",
+    "electrode": "rejected"
+  },
+  "variants": [
+    {
+      "electrodes": 3,
+      "channels": 2,
+      "physical_stack_mm": 59.05,
+      "envelope_mm": [
+        196.0,
+        210.0,
+        79.25
+      ],
+      "valid_solids_and_step_readback_count": 63,
+      "mesh_triangles": 41292,
+      "positive_volume_interferences": 0
+    },
+    {
+      "electrodes": 5,
+      "channels": 4,
+      "physical_stack_mm": 67.75,
+      "envelope_mm": [
+        196.0,
+        210.0,
+        87.95
+      ],
+      "valid_solids_and_step_readback_count": 75,
+      "mesh_triangles": 62004,
+      "positive_volume_interferences": 0
+    },
+    {
+      "electrodes": 7,
+      "channels": 6,
+      "physical_stack_mm": 76.45,
+      "envelope_mm": [
+        196.0,
+        210.0,
+        96.65
+      ],
+      "valid_solids_and_step_readback_count": 87,
+      "mesh_triangles": 82716,
+      "positive_volume_interferences": 0
+    }
+  ],
+  "scope": "Nominal CAD solids, STEP round-trip, mesh closure, geometry only"
+}
