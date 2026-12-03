@@ -1,0 +1,17 @@
+{
+  "scope": "Engineering review, CAD geometry only",
+  "solid_count": 61,
+  "broad_phase_pairs_checked_for_overlap": 167,
+  "nominal_positive_volume_overlaps": 0,
+  "compressed_stack_mm": 101.0,
+  "free_stack_mm": 101.60000000000001,
+  "frame_pitch_mm": 6.199999999999999,
+  "interelectrode_clearance_mm": 5.199999999999999,
+  "electrode_seat_z_mm": 3.0999999999999996,
+  "pin_engagement_beyond_gasket_mm": 1.6,
+  "bolt_projection_after_nut_mm": 3.5,
+  "free_stack_bolt_projection_mm": 2.9,
+  "port_area_ratio": 12.641975308641975,
+  "connected_fluid_domains_bridging_tubes": 1,
+  "step_roundtrip_solid_count": 61
+}
