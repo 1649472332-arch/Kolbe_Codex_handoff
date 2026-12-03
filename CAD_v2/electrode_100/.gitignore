@@ -1,0 +1,4 @@
+/*-work.json
+/generated/*.FCStd.*
+/generated/*.FCStd[0-9]*
+/__pycache__/

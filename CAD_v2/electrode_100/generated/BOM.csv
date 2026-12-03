@@ -1,0 +1,19 @@
+Assembly item,Zone,Candidate material,Nominal mm,Qty
+FrontBacking,backing,Aluminium candidate,204x242x32,1
+FrontInsulator,insulator,Insulating polymer TBD,"204x242x12, integral sleeve OD40",1
+FrontPin,hardware,Steel candidate,D5x10,2
+FrontTube,tube,Chemistry and fitting TBD,ID32/OD42x35 envelope,1
+FrontBlind,tube,Closure and seal TBD,D48x6 envelope,1
+RearBacking,backing,Aluminium candidate,204x242x32,1
+RearInsulator,insulator,Insulating polymer TBD,"204x242x12, integral sleeve OD40",1
+RearPin,hardware,Steel candidate,D5x10,2
+RearBlind,tube,Closure and seal TBD,D48x6 envelope,1
+RearTube,tube,Chemistry and fitting TBD,ID32/OD42x35 envelope,1
+Frame,frame,Insulating polymer TBD,144x194x5.6,2
+Electrode,electrode,Titanium candidate,"100x100x1, tab 20x62x1",2
+Gland,seal,EPDM candidate,26x6x2.5,2
+Gasket,seal,EPDM candidate,"143x193x0.8 free, 0.6 assembled",3
+Bolt,hardware,Steel grade TBD,M8x115 simplified,10
+FrontWasher,hardware,Steel grade TBD,ID8.4/OD16x2,10
+RearWasher,hardware,Steel grade TBD,ID8.4/OD16x2,10
+Nut,hardware,Steel grade TBD,"M8, AF13x6.5",10
